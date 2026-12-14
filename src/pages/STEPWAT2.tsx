@@ -34,7 +34,7 @@ const STEPWAT2 = () => {
                     >
                         Run STEPWAT2
                         <GoArrowUpRight size={15} className="ml-1" />
-                        <span className="absolute left-0 bottom-[-2px] w-full h-[1px] bg-black opacity-0 group-hover:opacity-100 transition-opacity duration-300"></span>
+                        <span className="absolute left-0 bottom-[-2px] w-full h-px bg-black opacity-0 group-hover:opacity-100 transition-opacity duration-300"></span>
                     </a>
                     <a
                         href="https://github.com/DrylandEcology/rSFSTEP2"
@@ -44,7 +44,7 @@ const STEPWAT2 = () => {
                     >
                         Run the R program
                         <GoArrowUpRight size={15} className="ml-1" />
-                        <span className="absolute left-0 bottom-[-2px] w-full h-[1px] bg-black opacity-0 group-hover:opacity-100 transition-opacity duration-300"></span>
+                        <span className="absolute left-0 bottom-[-2px] w-full h-px bg-black opacity-0 group-hover:opacity-100 transition-opacity duration-300"></span>
                     </a>
                 </div>
 

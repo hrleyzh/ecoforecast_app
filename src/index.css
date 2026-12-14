@@ -1,6 +1,40 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import 'tailwindcss';
+
+@theme {
+  --breakpoint-*: initial;
+  --breakpoint-xs: 480px;
+  --breakpoint-sm: 768px;
+  --breakpoint-ssm: 810px;
+  --breakpoint-md: 1130px;
+
+  --color-blue: #1a73e8;
+  --color-dark-grey: #444;
+  --color-grey: #9c9c9c;
+  --color-light-grey: #fafafa;
+
+  --font-product-sans-regular: Product Sans Regular, sans-serif;
+  --font-product-sans-light-regular: Product Sans Light Regular, sans-serif;
+  --font-product-sans-medium-regular: Product Sans Medium Regular, sans-serif;
+  --font-product-sans-light-italic: Product Sans Light Italic, sans-serif;
+}
+
+/*
+  The default border color has changed to `currentcolor` in Tailwind CSS v4,
+  so we've added these compatibility styles to make sure everything still
+  looks the same as it did with Tailwind CSS v3.
+
+  If we ever want to remove these styles, we need to add an explicit border
+  color utility to any element that depends on these defaults.
+*/
+@layer base {
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: var(--color-gray-200, currentcolor);
+  }
+}
 
 /** prevents weird styling of font **/
 .no-contextual-alternates {
