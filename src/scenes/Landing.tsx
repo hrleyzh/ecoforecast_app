@@ -5,11 +5,11 @@ import { GoArrowUpRight } from "react-icons/go";
 const Landing = () => {
     return (
         <section
-            className="relative flex items-center h-[30rem] md:h-[40rem] sm:h-[34rem] pb-20 sm:pb-10 pt-32 sm:pt-20"
+            className="relative flex items-center h-120 md:h-160 sm:h-136 pb-20 sm:pb-10 pt-32 sm:pt-20"
             style={{ backgroundImage: `url(${backgroundImg})`, backgroundSize: "cover", backgroundPosition: "center" }}
         >
             {/* BLACK OVERLAY */}
-            <div className="absolute inset-0 bg-black bg-opacity-35"></div>
+            <div className="absolute inset-0 bg-black/35"></div>
 
             {/* LANDING TEXT */}
             <div className="z-30 text-left mx-auto px-5 sm:px-10 md:px-5 md:w-[1088px]">

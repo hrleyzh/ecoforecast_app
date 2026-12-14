@@ -41,7 +41,7 @@ const GettingStarted = () => {
                     >
                         About STEPWAT2
                         <HiChevronRight size={14} className="ml-1" />
-                        <span className="absolute left-0 bottom-[4px] w-full h-[1px] bg-black opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                        <span className="absolute left-0 bottom-[4px] w-full h-px bg-black opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                     </a>
                 </div>
 

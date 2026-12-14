@@ -14,7 +14,8 @@ const linkSizes: Record<LinkSize, string> = {
     large: "text-sm sm:text-base px-5 sm:px-7 py-2 sm:py-3",
 };
 const linkBehavior = "tracking-wide flex items-center justify-center hover:opacity-90 transition-opacity duration-300";
-const buttonBehavior = "text-sm px-6 py-3 hover:bg-opacity-90 transition-colors duration-300";
+const buttonHovers: Record<Tone, string> = { brand: "hover:bg-blue/90", neutral: "hover:bg-black/90" };
+const buttonBehavior = "text-sm px-6 py-3 transition-colors duration-300";
 
 // href selects a native link; otherwise this is a native button. className is
 // reserved for surrounding layout (margins), rather than appearance overrides.
@@ -35,7 +36,7 @@ const Button = (props: LinkProps | NativeButtonProps) => {
         <button
             {...buttonProps}
             type={type}
-            className={`${base} ${tones[tone]} ${buttonBehavior} ${className}`}
+            className={`${base} ${tones[tone]} ${buttonHovers[tone]} ${buttonBehavior} ${className}`}
         />
     );
 };

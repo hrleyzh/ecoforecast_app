@@ -73,7 +73,7 @@ const Contact = () => {
                   type="text"
                   required
                   autoComplete="name"
-                  className="w-full border-grey rounded-md p-2 focus:border-black border focus:outline-none transition duration-300"
+                  className="w-full border-grey rounded-md p-2 focus:border-black border focus:outline-hidden transition duration-300"
                   id="contact-name"
                   {...register("name", { required: true })}
                 />
@@ -84,7 +84,7 @@ const Contact = () => {
                   type="email"
                   required
                   autoComplete="email"
-                  className="w-full border-grey rounded-md p-2 focus:border-black border focus:outline-none transition duration-300"
+                  className="w-full border-grey rounded-md p-2 focus:border-black border focus:outline-hidden transition duration-300"
                   id="contact-email"
                   {...register("email", { required: true })}
                 />
@@ -93,7 +93,7 @@ const Contact = () => {
                 <label htmlFor="contact-message" className="block mb-1">Message *</label>
                 <textarea
                   required
-                  className="w-full border-grey rounded-md p-2 h-52 resize-none focus:border-black border focus:outline-none transition duration-300"
+                  className="w-full border-grey rounded-md p-2 h-52 resize-none focus:border-black border focus:outline-hidden transition duration-300"
                   id="contact-message"
                   {...register("message", { required: true })}
                 />
